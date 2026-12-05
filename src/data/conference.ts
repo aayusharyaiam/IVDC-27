@@ -17,10 +17,10 @@ export const conference = {
 }
 
 export const dates: DateItem[] = [
-  { label: 'Abstract submission', date: '25 November 2026', previousDate: '05 November 2026', iso: '2026-11-25', detail: 'Share a concise 250–300 word abstract.' },
-  { label: 'Acceptance notification', date: '01 December 2026', previousDate: '15 November 2026', iso: '2026-12-01', detail: 'Authors will be notified about abstract decisions.' },
-  { label: 'Full paper submission', date: '05 December 2026', iso: '2026-12-05', detail: 'Submit the complete paper of up to 5,000–6,000 words.' },
-  { label: 'Registration deadline', date: '10 December 2026', iso: '2026-12-10', detail: 'Complete registration before the conference window.' },
+  { label: 'Abstract submission', date: '20 December 2026', previousDate: '25 November 2026', iso: '2026-12-20', detail: 'Share a concise 250–300 word abstract.' },
+  { label: 'Acceptance notification', date: '26 December 2026', previousDate: '01 December 2026', iso: '2026-12-26', detail: 'Authors will be notified about abstract decisions.' },
+  { label: 'Registration deadline', date: '31 December 2026', previousDate: '10 December 2026', iso: '2026-12-31', detail: 'Complete registration before the conference window.' },
+  { label: 'Full paper submission', date: '03 January 2027', previousDate: '05 December 2026', iso: '2027-01-03', detail: 'Submit the complete paper of up to 5,000–6,000 words.' },
   { label: 'Conference', date: '22nd – 23rd January 2027', iso: '2027-01-22', detail: 'Meet the IVDC–2027 community at BIT Mesra, Patna.' },
 ]
 
